@@ -1,0 +1,157 @@
+.app {
+  width: 350px;
+  min-height: 400px;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 5px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+main {
+  padding: 20px;
+}
+
+.tab-info {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-left: 4px solid #667eea;
+}
+
+.tab-info p {
+  margin: 0 0 5px 0;
+  font-size: 12px;
+}
+
+.tab-info .url {
+  font-family: monospace;
+  font-size: 11px;
+  color: #666;
+  word-break: break-all;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.primary-btn, .secondary-btn {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.primary-btn {
+  background: #667eea;
+  color: white;
+}
+
+.primary-btn:hover:not(:disabled) {
+  background: #5a67d8;
+  transform: translateY(-1px);
+}
+
+.play-btn {
+  background: #48bb78;
+  color: white;
+}
+
+.play-btn:hover:not(:disabled) {
+  background: #38a169;
+  transform: translateY(-1px);
+}
+
+.secondary-btn {
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.secondary-btn:hover:not(:disabled) {
+  background: #cbd5e0;
+}
+
+.auto-refresh-btn {
+  background: #f7fafc;
+  color: #4a5568;
+  border: 2px solid #e2e8f0;
+}
+
+.auto-refresh-btn:hover:not(:disabled) {
+  background: #edf2f7;
+  border-color: #cbd5e0;
+}
+
+.auto-refresh-btn.active {
+  background: #fed7d7;
+  color: #c53030;
+  border-color: #feb2b2;
+  animation: pulse 2s infinite;
+}
+
+.auto-refresh-btn.active:hover:not(:disabled) {
+  background: #fbb6ce;
+  border-color: #f687b3;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.primary-btn:disabled, .play-btn:disabled, .secondary-btn:disabled, .auto-refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.status {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f0fff4;
+  border: 1px solid #9ae6b4;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.status.auto-status {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.status.auto-status p {
+  color: #1e40af;
+}
+
+.status p {
+  margin: 0;
+  color: #22543d;
+  font-size: 13px;
+}

@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Edge React Extension",
+  "version": "1.0.0",
+  "description": "My Edge extension built with React + Vite.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage", "activeTab", "scripting", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
